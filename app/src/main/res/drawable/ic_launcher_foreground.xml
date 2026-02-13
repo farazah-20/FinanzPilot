@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dollar/Euro sign as foreground -->
+    <path
+        android:fillColor="#D4A843"
+        android:pathData="M54,28 C54,28 46,30 43,36 C40,42 42,48 48,50 C48,50 54,52 58,55 C62,58 63,64 60,68 C57,72 50,74 50,74"
+        android:strokeWidth="4"
+        android:strokeColor="#D4A843"
+        android:fillType="nonZero" />
+    <path
+        android:strokeColor="#D4A843"
+        android:strokeWidth="3.5"
+        android:pathData="M54,22 L54,82"
+        android:strokeLineCap="round" />
+    <path
+        android:strokeColor="#D4A843"
+        android:strokeWidth="3.5"
+        android:pathData="M50,22 L50,82"
+        android:strokeLineCap="round" />
+</vector>

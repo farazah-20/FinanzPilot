@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Legacy backup rules for Android 11 and below.
+    Excludes database from auto backup.
+-->
+<full-backup-content>
+    <exclude domain="database" path="finanzpilot_database" />
+    <exclude domain="database" path="finanzpilot_database-shm" />
+    <exclude domain="database" path="finanzpilot_database-wal" />
+</full-backup-content>
